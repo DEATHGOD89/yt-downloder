@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+!YouTube_Downloader.spec
+
+# Archives and packages
+*.zip
+*.tar.gz
+*.7z
+
+# Local configs, shortcuts, and logs
+crash_log.txt
+*.log
+*.lnk
+settings.json
+*.tmp
+README.txt
+
+# Bundled large binaries (distributed via GitHub Releases)
+bin/
+*.exe
+
+# VS Code / IDE
+.vscode/
+.idea/
